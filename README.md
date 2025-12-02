@@ -15,7 +15,8 @@ This project examines how the theoretical foundations of the Random Forest algor
 ├── molecule_classification_dataset.csv   # ChEMBL-derived dataset
 ├── image/
 │   └── RF_image1.png                     # Random Forest workflow illustration
-├── Requirements.txt or environment file !!!!!UPDATE!!!!!
+├── environment.yml
+├── Makefile
 └── README.md
 ```
 
@@ -24,11 +25,24 @@ We analyze a multi-target bioactivity dataset derived from ChEMBL. Each compound
 
 
 # Installation
-!!!NEED TO UPDATE!!!
 
+Follow the steps below to create and manage the Conda environment using the Makefile. Run these commands in your terminal:
+
+### 1. Create the environment
+```bash
+make create
+```
+### 2. Activate the environment
+```bash
+make activate
+```
+### 3. Delete the environment
+```bash
+make delete
+```
 
 # How to Run
-!!!NEED TO UPDATE!!!
+!!!NEED TO UPDATE!!! (make a script for the notebook to run on the )
 
 
 # Project Pipeline
