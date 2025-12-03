@@ -21,7 +21,7 @@ This project examines how the theoretical foundations of the Random Forest algor
 ```
 
 # Dataset Description
-We analyze a multi-target bioactivity dataset derived from ChEMBL. Each compound includes a canonical SMILES string, computed molecular descriptors (molecular weight, LogP, HBA, HBD, TPSA, etc.), and a categorical protein target label. Because the dataset contains chemically meaningful features and discrete class labels, it is well suited for supervised machine-learning models such as random forests. The dataset used in this project is available at:  https://www.kaggle.com/datasets/xjoannax88/multitarget-bioactivity-chembl/data
+We analyze a multi-target bioactivity dataset derived from ChEMBL. Each compound includes a canonical SMILES string, computed molecular descriptors (molecular weight, LogP, HBA, HBD, TPSA, etc.), and a categorical protein target label. Because the dataset contains chemically meaningful features and discrete class labels, it is well suited for supervised machine-learning models such as random forests. The dataset used in this project is available at: https://www.kaggle.com/datasets/xjoannax88/multitarget-bioactivity-chembl/data
 
 
 # Installation
