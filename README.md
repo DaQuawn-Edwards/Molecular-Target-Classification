@@ -65,3 +65,5 @@ Our model shows strong performance on the protein target prediction task:
 
 # Discussion
 Random Forest predicts protein targets effectively using only basic molecular descriptors, showing its value for tabular chemical data. However, the model lacks structural information from SMILES and is influenced by class imbalance. Future improvements could integrate fingerprint or graph based features for greater chemical sensitivity.
+
+# Team Contribution Statement
