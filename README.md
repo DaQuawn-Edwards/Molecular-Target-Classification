@@ -40,17 +40,12 @@ make activate
 ```bash
 make delete
 ```
-
-# How to Run
-!!!NEED TO UPDATE!!! (make a script for the notebook to run on the )
-
-
 # Project Pipeline
 We clean the ChEMBL dataset by removing unused identifiers, imputing missing descriptor values, and label encoding protein targets. Five molecular descriptors serve as features. After an 80 and 20 stratified split, we train a Random Forest classifier (300 trees, sqrt feature sampling, class balanced weighting) and evaluate performance with accuracy, F1 scores, and feature importances.
 
 
 # Theory of Random Forest
-Random Forest aggregates many decision trees trained on bootstrap samples while using random subsets of features at each split. This dual randomness reduces overfitting and correlations between trees, producing a more stable classifier than a single tree. A few key hyperparameters—number of trees, tree depth, and feature sampling—control the balance between variance and bias.
+Random Forest aggregates many decision trees trained on bootstrap samples while using random subsets of features at each split. This dual randomness reduces overfittgit ing and correlations between trees, producing a more stable classifier than a single tree. A few key hyperparameters—number of trees, tree depth, and feature sampling—control the balance between variance and bias.
 
 
 # Results
